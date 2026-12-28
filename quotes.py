@@ -1,6 +1,8 @@
 quotes = [
 "Talk is cheap. Show me the code.",
 "First, solve the problem. Then, write the code.",
+"Make it work, make it right, make it fast.",
+
 ]
 print(90)
 def show():
